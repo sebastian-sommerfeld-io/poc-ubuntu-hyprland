@@ -10,12 +10,10 @@ if [[ ! -d $target ]]; then
 fi
 cd "$target"
 
-# Preselect the choices from the video. NVIDIA must be ticked by hand in the menu.
+# Preselect options in the menu. Others (nvidia, zsh, pokemon) can be ticked by hand.
 cat >video-preset.sh <<'PRESET'
 bluetooth="Y"
 thunar="Y"
-zsh="Y"
-pokemon="Y"
 dots="Y"
 PRESET
 

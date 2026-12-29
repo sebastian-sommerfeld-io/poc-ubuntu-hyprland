@@ -17,7 +17,7 @@ desktop around it:
 | Desktop             | Waybar (top bar), Rofi (app launcher), SwayNC (notifications), Quickshell      |
 | Look                | KooL dotfiles, GTK themes, fonts, wallpapers and matching colors               |
 | Apps                | kitty (terminal), Thunar and Yazi (file managers), screenshot and media tools  |
-| Shell               | zsh with Oh My Zsh, which becomes your default shell                           |
+| Shell (if chosen)   | zsh with Oh My Zsh, which becomes your default shell                           |
 | Build tools         | Compilers, development libraries and Rust, because some parts are compiled     |
 | Drivers (if chosen) | NVIDIA driver, including changes to the boot configuration                     |
 
@@ -60,9 +60,10 @@ Turn off automatic suspend first (**Settings > Power**), because compiling takes
 ```
 
 1. Answer the first question with `y` and confirm the welcome screens.
-2. A menu opens with the choices from the video already selected: `bluetooth`, `thunar`, `zsh`, `pokemon` and `dots`.
-   Change them with the arrow keys and the space bar. Keep `dots`, which is the preconfigured desktop.
-3. If you have an NVIDIA GPU, also select `nvidia`.
+2. A menu opens with `bluetooth`, `thunar` and `dots` already selected. Change the selection with the arrow keys and the
+   space bar. Keep `dots`, which is the preconfigured desktop.
+3. If you have an NVIDIA GPU, also select `nvidia`. The video also selects `zsh` (shell) and `pokemon` (prints a Pokemon
+   in new terminals). Both are optional.
 4. Press Tab to reach **Ok** and confirm.
 
 Stay nearby, because the installer asks more questions:
