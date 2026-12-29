@@ -9,6 +9,9 @@ sudo apt upgrade -y
 # Package list from the video
 sudo apt install -y git wget curl golang gcc clang libdrm-dev libgtk-3-dev fzf make cmake
 
+# Editor for the settings menu
+sudo apt install -y vim
+
 # Not in the video: Ubuntu 26.10 packages Quickshell, which saves compiling it.
 # Ubuntu 26.04 does not, so there the installer in step 2 compiles it.
 if apt-cache show quickshell >/dev/null 2>&1; then
