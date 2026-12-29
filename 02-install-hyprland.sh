@@ -2,7 +2,7 @@
 # Download and run the KooL Hyprland installer. Do not run this with sudo.
 set -euo pipefail
 
-target="$HOME/Ubuntu-Hyprland"
+target="/tmp/hyprland-install/Ubuntu-Hyperland"
 
 # 26.04 is the installer's newest branch; there is none for 26.10
 if [[ ! -d $target ]]; then
