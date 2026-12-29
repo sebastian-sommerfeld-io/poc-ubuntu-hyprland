@@ -19,5 +19,10 @@ pokemon="Y"
 dots="Y"
 PRESET
 
-# --install-ubuntu: use Ubuntu's Hyprland package instead of a third-party PPA
-./install.sh --install-ubuntu --preset "$target/video-preset.sh" "$@"
+# The desktop configuration needs Hyprland 0.55 or newer. Ubuntu 26.10 has 0.56.
+# Ubuntu 26.04 only has 0.53, so use the installer's default PPA there.
+source="--install-ubuntu"
+if grep -q '^VERSION_ID="26.04"' /etc/os-release; then
+    source="--install-ppa"
+fi
+./install.sh "$source" --preset "$target/video-preset.sh" "$@"

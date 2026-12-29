@@ -30,7 +30,10 @@ GNOME stays installed. You choose between GNOME and Hyprland on the login screen
 
 ## Requirements
 
-- Ubuntu 26.10 desktop with at least 10 GB of free space
+- Ubuntu 26.10 desktop with at least 10 GB of free space. Check your version with `lsb_release -a`.
+- Ubuntu 26.04 also works with these scripts, with two differences: Hyprland comes from a third-party package source
+  (`ppa:cppiber/hyprland`), because Ubuntu's own version is too old, and step 2 takes longer because Quickshell is
+  compiled.
 - A user with `sudo` rights. Do not run the scripts themselves with `sudo`.
 - In a virtual machine: 3D acceleration enabled, otherwise Hyprland may not start
 
