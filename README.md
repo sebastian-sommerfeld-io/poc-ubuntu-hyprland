@@ -28,6 +28,12 @@ GNOME stays installed. You choose between GNOME and Hyprland on the login screen
 > package manager and changes system and user settings. You are responsible for your own backups. Create one before
 > you start. The installer's authors also do not test on Ubuntu 26.10, only on 26.04.
 
+<!-- separates the two admonitions -->
+
+> [!CAUTION]
+> I did not get this setup to run inside a virtual machine. I tried VMware Workstation. VirtualBox will most likely fail
+> too, because I had problems with Hyprland in both VMware and VirtualBox when I used Omarchy.
+
 ## Requirements
 
 - Ubuntu 26.10 desktop with at least 10 GB of free space. Check your version with `lsb_release -a`.
@@ -37,7 +43,7 @@ GNOME stays installed. You choose between GNOME and Hyprland on the login screen
 - The installer is downloaded to `/tmp`, but compiles in `/var/tmp/hyprland-build`. Ubuntu keeps `/tmp` in RAM, which
   is too small for the builds. You can delete `/var/tmp/hyprland-build` after the installation.
 - A user with `sudo` rights. Do not run the scripts themselves with `sudo`.
-- In a virtual machine: 3D acceleration enabled, otherwise Hyprland may not start
+- A physical machine is recommended. If you still try a virtual machine, enable 3D acceleration.
 
 ## Step 1: Prepare the system
 
@@ -69,10 +75,16 @@ Turn off automatic suspend first (**Settings > Power**), because compiling takes
 Stay nearby, because the installer asks more questions:
 
 - your password, possibly several times
-- keyboard layout, default editor and similar preferences
+- keyboard layout and similar preferences
 - monitor resolution: `1` for below 1440p, `2` for 1440p and above
-- extra wallpapers: a 1 GB download, `n` is fine
 - if something failed: `r` retries it, `c` continues, `a` aborts
+
+These questions are answered for you by `dots-preferences.sh`. Edit that file before step 2 to change them:
+
+- `vim` as editor for the settings menu
+- weather in Celsius
+- 24-hour clock in the top bar and on the lock screen
+- no additional wallpapers (a 1 GB download)
 
 Answer `y` at the end to reboot.
 
