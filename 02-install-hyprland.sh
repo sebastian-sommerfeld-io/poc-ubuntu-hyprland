@@ -17,11 +17,12 @@ export BUILD_ROOT="/var/tmp/hyprland-build"
 export TMPDIR="/var/tmp"
 mkdir -p "$BUILD_ROOT"
 
-# Preselect options in the menu. Others (nvidia, zsh, pokemon) can be ticked by hand.
+# Preselect options in the menu. Others (nvidia, zsh) can be ticked by hand.
 cat >video-preset.sh <<'PRESET'
 bluetooth="Y"
 thunar="Y"
 dots="Y"
+pokemon="Y"
 PRESET
 
 # Apply dots-preferences.sh (vim, Celsius, 24h clock, no extra wallpapers) before the desktop configuration is installed
