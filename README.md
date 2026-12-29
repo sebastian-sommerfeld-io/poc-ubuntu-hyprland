@@ -1,5 +1,8 @@
 # Hyprland on Ubuntu 26.10
 
+> [!IMPORTANT]
+> This repository is only a proof of concept. It is not a finished or supported product.
+
 This guide adds the Hyprland desktop to an existing Ubuntu 26.10 installation. It follows the video
 [MindBlowing UBUNTU HyprLand Setup](https://youtu.be/R29lIyA6NMI) by Ksk Royal. The video is from June 2024 and uses
 Ubuntu 24.04, so the commands are adapted for 26.10.
@@ -66,10 +69,10 @@ Turn off automatic suspend first (**Settings > Power**), because compiling takes
 ```
 
 1. Answer the first question with `y` and confirm the welcome screens.
-2. A menu opens with `bluetooth`, `thunar` and `dots` already selected. Change the selection with the arrow keys and the
+2. A menu opens with `bluetooth`, `thunar`, `dots` and `pokemon` already selected. Change the selection with the arrow keys and the
    space bar. Keep `dots`, which is the preconfigured desktop.
-3. If you have an NVIDIA GPU, also select `nvidia`. The video also selects `zsh` (shell) and `pokemon` (prints a Pokemon
-   in new terminals). Both are optional.
+3. If you have an NVIDIA GPU, also select `nvidia`. The video also selects `zsh` (shell), which is optional. `pokemon` prints
+   a Pokemon in new terminals, but the installer only turns that on for `zsh`. In bash, run `pokemon-colorscripts -r`.
 4. Press Tab to reach **Ok** and confirm.
 
 Stay nearby, because the installer asks more questions:
