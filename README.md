@@ -34,8 +34,8 @@ GNOME stays installed. You choose between GNOME and Hyprland on the login screen
 - Ubuntu 26.04 also works with these scripts, with two differences: Hyprland comes from a third-party package source
   (`ppa:cppiber/hyprland`), because Ubuntu's own version is too old, and step 2 takes longer because Quickshell is
   compiled.
-- Enough memory: the installer is downloaded and compiled in `/tmp`, which Ubuntu 26.10 keeps in RAM and limits to half
-  of it. Check the space with `df -h /tmp`. If step 2 fails with `No space left on device`, give the VM more memory.
+- The installer is downloaded to `/tmp`, but compiles in `/var/tmp/hyprland-build`. Ubuntu keeps `/tmp` in RAM, which
+  is too small for the builds. You can delete `/var/tmp/hyprland-build` after the installation.
 - A user with `sudo` rights. Do not run the scripts themselves with `sudo`.
 - In a virtual machine: 3D acceleration enabled, otherwise Hyprland may not start
 

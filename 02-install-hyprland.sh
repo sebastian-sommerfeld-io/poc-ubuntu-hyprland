@@ -10,6 +10,11 @@ if [[ ! -d $target ]]; then
 fi
 cd "$target"
 
+# Compile on disk: /tmp is kept in RAM and is too small for the builds
+export BUILD_ROOT="/var/tmp/hyprland-build"
+export TMPDIR="/var/tmp"
+mkdir -p "$BUILD_ROOT"
+
 # Preselect options in the menu. Others (nvidia, zsh, pokemon) can be ticked by hand.
 cat >video-preset.sh <<'PRESET'
 bluetooth="Y"
